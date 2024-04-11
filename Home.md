@@ -9,4 +9,16 @@ Welcome to the fastapi-tutorial wiki!
 
 # Note
 ### `Path(..., kwargs)`
-- 경로 매개변수에 사용된 값을 검증하는데 사용
+> e3e5692332b39cdcb669c15758b7ebc2e9ade2fd
+- 경로 매개변수에 사용된 값을 검증하는데 사용.
+```python
+# ex) /todo/{todo_id} 검증
+@todo_router.get('/todo/{todo_id}')
+async def get_single_todo(todo_id: int = Path(..., title="The ID of the todo to retrieve.")) -> dict:
+    for todo in todo_list:
+        if todo.id == todo_id:
+            return { "todo": todo }
+    return {
+        "message": "Todo with supplied ID doesn't exist.."
+    }
+```
