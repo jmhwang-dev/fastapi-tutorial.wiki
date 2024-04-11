@@ -32,6 +32,10 @@ async def get_single_todo(todo_id: int = Path(..., title="The ID of the todo to 
 - HEAD: GET 메소드와 유사하지만, 본문을 제외한 헤더 정보만 가져옴. 웹 서버의 상태나 리소스의 존재 여부를 확인할 때 유용.
 - OPTIONS: 대상 리소스에 대해 통신 가능한 HTTP 메소드를 조회. 주로 CORS(Cross-Origin Resource Sharing)에서 사전 요청으로 사용.
 
+### POST & UPDATE
+- POST: 새로운 데이터 추가할 때 사용.
+- UPDATE: 서버상에 있는 기존 데이터를 변경할 때 사용.
+
 ### 알아두면 좋은 점
 - 안전한 메소드(Safe Methods): GET, HEAD 같은 메소드는 서버의 리소스를 변경하지 않는다는 것이 보장되어 있어 "안전하다"고 합니다.
 - 멱등성(Idempotency): GET, PUT, DELETE, HEAD 같은 메소드는 여러 번 수행해도 같은 결과를 보장합니다. 예를 들어, 동일한 DELETE 요청을 여러 번 수행해도 첫 번째 요청 이후에는 변화가 없습니다.
