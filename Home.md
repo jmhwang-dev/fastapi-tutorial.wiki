@@ -1,6 +1,6 @@
 Welcome to the fastapi-tutorial wiki!
 
-# command
+# Command
 `uvicorn api:app --port 8000 --reload`
 - `file:instance`: FastAPI 인스턴스가 존재하는 파이썬 파일과 FastAPI 인스턴스를 가지고 있는 변수 지정
 - `--port PORT`: 접속 포트 번호 지정
